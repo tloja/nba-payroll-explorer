@@ -17,7 +17,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -35,7 +35,25 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
+      "derivation": "sourced"
+    },
+    {
+      "id": "player:NOP-portemi01:2026-27",
+      "teamId": "NOP",
+      "season": "2026-27",
+      "chargeType": "player",
+      "label": "Michael Porter Jr.",
+      "playerId": "portemi01",
+      "capHit": 40806150,
+      "taxHit": 40806150,
+      "apronHit": 40806150,
+      "guaranteeStatus": "partial",
+      "guaranteedAmount": 12000000,
+      "optionType": null,
+      "sourceId": "basketball-reference",
+      "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -53,7 +71,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -71,79 +89,43 @@
       "optionType": "player",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
-      "id": "player:NOP-poolejo01:2026-27",
+      "id": "player:NOP-mannte01:2026-27",
       "teamId": "NOP",
       "season": "2026-27",
       "chargeType": "player",
-      "label": "Jordan Poole",
-      "playerId": "poolejo01",
-      "capHit": 34044642,
-      "taxHit": 34044642,
-      "apronHit": 34044642,
+      "label": "Terance Mann",
+      "playerId": "mannte01",
+      "capHit": 15500000,
+      "taxHit": 15500000,
+      "apronHit": 15500000,
       "guaranteeStatus": "full",
-      "guaranteedAmount": 34044642,
+      "guaranteedAmount": 15500000,
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
-      "id": "player:NOP-murphtr02:2026-27",
-      "teamId": "NOP",
-      "season": "2026-27",
-      "chargeType": "player",
-      "label": "Trey Murphy III",
-      "playerId": "murphtr02",
-      "capHit": 27000000,
-      "taxHit": 27000000,
-      "apronHit": 27000000,
-      "guaranteeStatus": "full",
-      "guaranteedAmount": 27000000,
-      "optionType": null,
-      "sourceId": "basketball-reference",
-      "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
-      "derivation": "sourced"
-    },
-    {
-      "id": "player:NOP-murphtr02:2027-28",
+      "id": "player:NOP-mannte01:2027-28",
       "teamId": "NOP",
       "season": "2027-28",
       "chargeType": "player",
-      "label": "Trey Murphy III",
-      "playerId": "murphtr02",
-      "capHit": 29000000,
-      "taxHit": 29000000,
-      "apronHit": 29000000,
+      "label": "Terance Mann",
+      "playerId": "mannte01",
+      "capHit": 16000000,
+      "taxHit": 16000000,
+      "apronHit": 16000000,
       "guaranteeStatus": "full",
-      "guaranteedAmount": 29000000,
+      "guaranteedAmount": 16000000,
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
-      "derivation": "sourced"
-    },
-    {
-      "id": "player:NOP-murphtr02:2028-29",
-      "teamId": "NOP",
-      "season": "2028-29",
-      "chargeType": "player",
-      "label": "Trey Murphy III",
-      "playerId": "murphtr02",
-      "capHit": 31000000,
-      "taxHit": 31000000,
-      "apronHit": 31000000,
-      "guaranteeStatus": "full",
-      "guaranteedAmount": 31000000,
-      "optionType": null,
-      "sourceId": "basketball-reference",
-      "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -161,7 +143,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -179,7 +161,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -197,7 +179,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -215,7 +197,7 @@
       "optionType": "player",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -233,7 +215,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -251,7 +233,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -269,7 +251,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -287,7 +269,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -305,7 +287,7 @@
       "optionType": "player",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -323,7 +305,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -341,7 +323,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -359,7 +341,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -377,7 +359,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -395,7 +377,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -413,7 +395,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -431,7 +413,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -449,7 +431,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -467,7 +449,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -485,7 +467,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -503,7 +485,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -521,7 +503,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -539,7 +521,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -557,7 +539,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -575,7 +557,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -593,7 +575,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     },
     {
@@ -611,7 +593,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "estimated"
     },
     {
@@ -629,22 +611,22 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NOP.html",
-      "retrievedAt": "2026-12-16T03:55:29.998Z",
+      "retrievedAt": "2026-12-16T19:06:41.702Z",
       "derivation": "sourced"
     }
   ],
   "reportedTotals": [
     {
       "season": "2026-27",
-      "total": 200024448
+      "total": 195285956
     },
     {
       "season": "2027-28",
-      "total": 188110100
+      "total": 175110100
     },
     {
       "season": "2028-29",
-      "total": 90640271
+      "total": 59640271
     },
     {
       "season": "2029-30",

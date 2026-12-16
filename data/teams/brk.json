@@ -3,21 +3,21 @@
   "teamLabel": "Brooklyn Nets",
   "capCharges": [
     {
-      "id": "player:BRK-portemi01:2026-27",
+      "id": "player:BRK-poolejo01:2026-27",
       "teamId": "BRK",
       "season": "2026-27",
       "chargeType": "player",
-      "label": "Michael Porter Jr.",
-      "playerId": "portemi01",
-      "capHit": 40806150,
-      "taxHit": 40806150,
-      "apronHit": 40806150,
-      "guaranteeStatus": "partial",
-      "guaranteedAmount": 12000000,
+      "label": "Jordan Poole",
+      "playerId": "poolejo01",
+      "capHit": 34044642,
+      "taxHit": 34044642,
+      "apronHit": 34044642,
+      "guaranteeStatus": "full",
+      "guaranteedAmount": 34044642,
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -35,7 +35,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -53,43 +53,61 @@
       "optionType": "player",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
-      "id": "player:BRK-mannte01:2026-27",
+      "id": "player:BRK-murphtr02:2026-27",
       "teamId": "BRK",
       "season": "2026-27",
       "chargeType": "player",
-      "label": "Terance Mann",
-      "playerId": "mannte01",
-      "capHit": 15500000,
-      "taxHit": 15500000,
-      "apronHit": 15500000,
+      "label": "Trey Murphy III",
+      "playerId": "murphtr02",
+      "capHit": 27000000,
+      "taxHit": 27000000,
+      "apronHit": 27000000,
       "guaranteeStatus": "full",
-      "guaranteedAmount": 15500000,
+      "guaranteedAmount": 27000000,
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
-      "id": "player:BRK-mannte01:2027-28",
+      "id": "player:BRK-murphtr02:2027-28",
       "teamId": "BRK",
       "season": "2027-28",
       "chargeType": "player",
-      "label": "Terance Mann",
-      "playerId": "mannte01",
-      "capHit": 16000000,
-      "taxHit": 16000000,
-      "apronHit": 16000000,
+      "label": "Trey Murphy III",
+      "playerId": "murphtr02",
+      "capHit": 29000000,
+      "taxHit": 29000000,
+      "apronHit": 29000000,
       "guaranteeStatus": "full",
-      "guaranteedAmount": 16000000,
+      "guaranteedAmount": 29000000,
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
+      "derivation": "sourced"
+    },
+    {
+      "id": "player:BRK-murphtr02:2028-29",
+      "teamId": "BRK",
+      "season": "2028-29",
+      "chargeType": "player",
+      "label": "Trey Murphy III",
+      "playerId": "murphtr02",
+      "capHit": 31000000,
+      "taxHit": 31000000,
+      "apronHit": 31000000,
+      "guaranteeStatus": "full",
+      "guaranteedAmount": 31000000,
+      "optionType": null,
+      "sourceId": "basketball-reference",
+      "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -107,7 +125,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -125,7 +143,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -143,7 +161,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -161,7 +179,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -179,7 +197,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -197,7 +215,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -215,7 +233,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -233,7 +251,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -251,7 +269,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -269,7 +287,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -287,7 +305,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -305,7 +323,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -323,7 +341,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -341,7 +359,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -359,7 +377,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -377,7 +395,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -395,7 +413,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -413,7 +431,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -431,7 +449,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -449,7 +467,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -467,7 +485,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -485,7 +503,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -503,7 +521,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -521,7 +539,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -539,7 +557,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -557,7 +575,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -575,7 +593,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -593,7 +611,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -611,7 +629,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -629,7 +647,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "sourced"
     },
     {
@@ -647,7 +665,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     },
     {
@@ -665,22 +683,22 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/BRK.html",
-      "retrievedAt": "2026-12-16T03:54:41.229Z",
+      "retrievedAt": "2026-12-16T19:05:53.122Z",
       "derivation": "estimated"
     }
   ],
   "reportedTotals": [
     {
       "season": "2026-27",
-      "total": 160105139
+      "total": 164843631
     },
     {
       "season": "2027-28",
-      "total": 119334047
+      "total": 132334047
     },
     {
       "season": "2028-29",
-      "total": 46411932
+      "total": 77411932
     },
     {
       "season": "2029-30",
