@@ -17,7 +17,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -35,7 +35,7 @@
       "optionType": "player",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "estimated"
     },
     {
@@ -53,7 +53,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -71,7 +71,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -89,62 +89,8 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
-    },
-    {
-      "id": "player:DEN-gordoaa01:2026-27",
-      "teamId": "DEN",
-      "season": "2026-27",
-      "chargeType": "player",
-      "label": "Aaron Gordon",
-      "playerId": "gordoaa01",
-      "capHit": 33658037,
-      "taxHit": 33658037,
-      "apronHit": 33658037,
-      "guaranteeStatus": "full",
-      "guaranteedAmount": 33658037,
-      "optionType": null,
-      "sourceId": "basketball-reference",
-      "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
-      "derivation": "sourced"
-    },
-    {
-      "id": "player:DEN-gordoaa01:2027-28",
-      "teamId": "DEN",
-      "season": "2027-28",
-      "chargeType": "player",
-      "label": "Aaron Gordon",
-      "playerId": "gordoaa01",
-      "capHit": 36350680,
-      "taxHit": 36350680,
-      "apronHit": 36350680,
-      "guaranteeStatus": "full",
-      "guaranteedAmount": 36350680,
-      "optionType": null,
-      "sourceId": "basketball-reference",
-      "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
-      "derivation": "sourced"
-    },
-    {
-      "id": "player:DEN-gordoaa01:2028-29",
-      "teamId": "DEN",
-      "season": "2028-29",
-      "chargeType": "player",
-      "label": "Aaron Gordon",
-      "playerId": "gordoaa01",
-      "capHit": 39043323,
-      "taxHit": 39043323,
-      "apronHit": 39043323,
-      "guaranteeStatus": "full",
-      "guaranteedAmount": 39043323,
-      "optionType": "player",
-      "sourceId": "basketball-reference",
-      "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
-      "derivation": "estimated"
     },
     {
       "id": "player:DEN-johnsca02:2026-27",
@@ -161,7 +107,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -179,7 +125,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -197,7 +143,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -215,7 +161,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -233,7 +179,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -251,44 +197,62 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
-      "id": "player:DEN-nnajize01:2026-27",
+      "id": "player:DEN-hachiru01:2026-27",
       "teamId": "DEN",
       "season": "2026-27",
       "chargeType": "player",
-      "label": "Zeke Nnaji",
-      "playerId": "nnajize01",
-      "capHit": 7466667,
-      "taxHit": 7466667,
-      "apronHit": 7466667,
+      "label": "Rui Hachimura",
+      "playerId": "hachiru01",
+      "capHit": 14000000,
+      "taxHit": 14000000,
+      "apronHit": 14000000,
       "guaranteeStatus": "full",
-      "guaranteedAmount": 7466667,
+      "guaranteedAmount": 14000000,
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
-      "id": "player:DEN-nnajize01:2027-28",
+      "id": "player:DEN-hachiru01:2027-28",
       "teamId": "DEN",
       "season": "2027-28",
       "chargeType": "player",
-      "label": "Zeke Nnaji",
-      "playerId": "nnajize01",
-      "capHit": 7466667,
-      "taxHit": 7466667,
-      "apronHit": 7466667,
+      "label": "Rui Hachimura",
+      "playerId": "hachiru01",
+      "capHit": 14000000,
+      "taxHit": 14000000,
+      "apronHit": 14000000,
       "guaranteeStatus": "full",
-      "guaranteedAmount": 7466667,
-      "optionType": "player",
+      "guaranteedAmount": 14000000,
+      "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "estimated"
+    },
+    {
+      "id": "player:DEN-jonesde02:2026-27",
+      "teamId": "DEN",
+      "season": "2026-27",
+      "chargeType": "player",
+      "label": "Derrick Jones Jr.",
+      "playerId": "jonesde02",
+      "capHit": 10476190,
+      "taxHit": 10476190,
+      "apronHit": 10476190,
+      "guaranteeStatus": "full",
+      "guaranteedAmount": 10476190,
+      "optionType": null,
+      "sourceId": "basketball-reference",
+      "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
+      "derivation": "sourced"
     },
     {
       "id": "player:DEN-jonessp01:2026-27",
@@ -305,7 +269,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -323,7 +287,25 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
+      "derivation": "sourced"
+    },
+    {
+      "id": "player:DEN-dunnkr01:2026-27",
+      "teamId": "DEN",
+      "season": "2026-27",
+      "chargeType": "player",
+      "label": "Kris Dunn",
+      "playerId": "dunnkr01",
+      "capHit": 5684800,
+      "taxHit": 5684800,
+      "apronHit": 5684800,
+      "guaranteeStatus": "full",
+      "guaranteedAmount": 5684800,
+      "optionType": null,
+      "sourceId": "basketball-reference",
+      "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -341,7 +323,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "estimated"
     },
     {
@@ -359,7 +341,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "estimated"
     },
     {
@@ -377,7 +359,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "estimated"
     },
     {
@@ -395,7 +377,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -413,7 +395,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -431,7 +413,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -449,7 +431,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     },
     {
@@ -467,22 +449,22 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/DEN.html",
-      "retrievedAt": "2026-12-17T15:20:38.204Z",
+      "retrievedAt": "2026-12-18T15:16:55.552Z",
       "derivation": "sourced"
     }
   ],
   "reportedTotals": [
     {
       "season": "2026-27",
-      "total": 219140512
+      "total": 208176798
     },
     {
       "season": "2027-28",
-      "total": 195049206
+      "total": 165231859
     },
     {
       "season": "2028-29",
-      "total": 121572007
+      "total": 82528684
     },
     {
       "season": "2029-30",
