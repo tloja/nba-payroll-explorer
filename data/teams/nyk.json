@@ -17,7 +17,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -27,15 +27,69 @@
       "chargeType": "player",
       "label": "Karl-Anthony Towns",
       "playerId": "townska01",
-      "capHit": 61015192,
-      "taxHit": 61015192,
-      "apronHit": 61015192,
+      "capHit": 49107145,
+      "taxHit": 49107145,
+      "apronHit": 49107145,
       "guaranteeStatus": "full",
-      "guaranteedAmount": 61015192,
+      "guaranteedAmount": 49107145,
+      "optionType": null,
+      "sourceId": "basketball-reference",
+      "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
+      "derivation": "sourced"
+    },
+    {
+      "id": "player:NYK-townska01:2028-29",
+      "teamId": "NYK",
+      "season": "2028-29",
+      "chargeType": "player",
+      "label": "Karl-Anthony Towns",
+      "playerId": "townska01",
+      "capHit": 53035714,
+      "taxHit": 53035714,
+      "apronHit": 53035714,
+      "guaranteeStatus": "full",
+      "guaranteedAmount": 53035714,
+      "optionType": null,
+      "sourceId": "basketball-reference",
+      "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
+      "derivation": "sourced"
+    },
+    {
+      "id": "player:NYK-townska01:2029-30",
+      "teamId": "NYK",
+      "season": "2029-30",
+      "chargeType": "player",
+      "label": "Karl-Anthony Towns",
+      "playerId": "townska01",
+      "capHit": 56964285,
+      "taxHit": 56964285,
+      "apronHit": 56964285,
+      "guaranteeStatus": "full",
+      "guaranteedAmount": 56964285,
+      "optionType": null,
+      "sourceId": "basketball-reference",
+      "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
+      "derivation": "sourced"
+    },
+    {
+      "id": "player:NYK-townska01:2030-31",
+      "teamId": "NYK",
+      "season": "2030-31",
+      "chargeType": "player",
+      "label": "Karl-Anthony Towns",
+      "playerId": "townska01",
+      "capHit": 60892856,
+      "taxHit": 60892856,
+      "apronHit": 60892856,
+      "guaranteeStatus": "full",
+      "guaranteedAmount": 60892856,
       "optionType": "player",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "estimated"
     },
     {
@@ -53,7 +107,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -71,7 +125,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -89,7 +143,7 @@
       "optionType": "player",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "estimated"
     },
     {
@@ -107,7 +161,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -125,7 +179,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -143,7 +197,7 @@
       "optionType": "player",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "estimated"
     },
     {
@@ -161,7 +215,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -179,7 +233,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -197,7 +251,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -215,7 +269,7 @@
       "optionType": "player",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "estimated"
     },
     {
@@ -233,7 +287,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -251,7 +305,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "estimated"
     },
     {
@@ -269,7 +323,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -287,7 +341,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -305,7 +359,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -323,7 +377,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -341,7 +395,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -359,7 +413,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -377,7 +431,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -395,7 +449,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -413,7 +467,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "estimated"
     },
     {
@@ -431,7 +485,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "estimated"
     },
     {
@@ -449,7 +503,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -467,7 +521,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -485,7 +539,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -503,7 +557,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -521,7 +575,7 @@
       "optionType": "team",
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "estimated"
     },
     {
@@ -539,7 +593,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -557,7 +611,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -575,7 +629,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     },
     {
@@ -593,7 +647,7 @@
       "optionType": null,
       "sourceId": "basketball-reference",
       "sourceUrl": "https://www.basketball-reference.com/contracts/NYK.html",
-      "retrievedAt": "2026-12-28T19:24:49.035Z",
+      "retrievedAt": "2026-12-29T16:46:04.927Z",
       "derivation": "sourced"
     }
   ],
@@ -604,15 +658,19 @@
     },
     {
       "season": "2027-28",
-      "total": 226434292
+      "total": 214526245
     },
     {
       "season": "2028-29",
-      "total": 144555486
+      "total": 197591200
     },
     {
       "season": "2029-30",
-      "total": 50928570
+      "total": 107892855
+    },
+    {
+      "season": "2030-31",
+      "total": 60892856
     }
   ]
 }
